@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    font-size: 70px;
+}
+
+nav {
+    background: #2c3e50;
+    padding: 15px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+    margin-right: 20px;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    display: block;
+}
+
+section {
+    max-width: 1000px;
+    margin: 100px auto;
+    padding: 40px;
+    border-bottom: 1px solid #ccc;
+}
+
+section h1,
+section h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+section h1 {
+    font-size: 28px;
+}
+
+section h2 {
+    font-size: 24px;
+}
+
+/* PARRAFOS */
+section p {
+    font-size: 18px;
+    color: #555;
+}
